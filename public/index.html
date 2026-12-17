@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suryakanta Cloud Vault</title>
+  <meta name="description" content="Suryakanta Cloud Vault. Your Files. Your Cloud. Your Control.">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dark-mode.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script src="/assets/js/theme.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/"><img src="/assets/icons/favicon.svg" alt="" width="36" height="36"><span>Suryakanta <b>Cloud Vault</b></span></a>
+  <span id="mode" class="mode" hidden>Administrator Mode</span>
+  <div class="top-actions">
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle light or dark mode"></button>
+    <button class="icon-btn" type="button" id="account" aria-label="Account" data-icon="user"></button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">Private cloud storage on Google Drive</p>
+    <h1>Your Files. Your Cloud. <span>Your Control.</span></h1>
+    <p>Browse shared files, find what you need in seconds, and download it securely.</p>
+    <div class="button-row">
+      <button class="btn primary" type="button" id="get-started">Get Started</button>
+      <a class="btn ghost" href="/dashboard.html">Open file library</a>
+    </div>
+  </section>
+  <section class="wrap" id="browse">
+    <h2 class="page-title">My Files</h2>
+    <p class="muted">Browse the files shared from this vault</p>
+    <div id="files"></div>
+  </section>
+  <section class="wrap">
+    <h2 class="section-title">Built for finding things</h2>
+    <div class="grid">
+      <article class="card" data-icon="search"><h3>Instant search</h3><p class="muted">Search by name, extension or type, with results as you type.</p></article>
+      <article class="card" data-icon="sliders"><h3>Precise filters</h3><p class="muted">Narrow by documents, images, video, archives, code and more.</p></article>
+      <article class="card" data-icon="download"><h3>Verified downloads</h3><p class="muted">A short form, then a download link that expires in two minutes.</p></article>
+    </div>
+  </section>
+  <section class="wrap">
+    <h2 class="section-title">How your storage is protected</h2>
+    <div class="grid">
+      <article class="card" data-icon="lock"><h3>Private by default</h3><p class="muted">Nothing is visible to visitors until the owner publishes it.</p></article>
+      <article class="card" data-icon="shield"><h3>Checked on the server</h3><p class="muted">Every request is authorised by the backend, not by hidden buttons.</p></article>
+      <article class="card" data-icon="drive"><h3>Stored in Google Drive</h3><p class="muted">Access keys stay encrypted on the server and never reach your browser.</p></article>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <strong>Suryakanta Cloud Vault</strong>
+  <span>Your Files. Your Cloud. Your Control.</span>
+  <span class="muted small">Files are stored in Google Drive. Download requests record your name, email address and time.</span>
+</footer>
+<script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>

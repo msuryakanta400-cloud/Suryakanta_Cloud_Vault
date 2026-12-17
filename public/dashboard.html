@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>File library · Suryakanta Cloud Vault</title>
+  <meta name="description" content="Suryakanta Cloud Vault. Your Files. Your Cloud. Your Control.">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dark-mode.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script src="/assets/js/theme.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/"><img src="/assets/icons/favicon.svg" alt="" width="36" height="36"><span>Suryakanta <b>Cloud Vault</b></span></a>
+  <span id="mode" class="mode" hidden>Administrator Mode</span>
+  <div class="top-actions">
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle light or dark mode"></button>
+    <button class="icon-btn" type="button" id="account" aria-label="Account" data-icon="user"></button>
+  </div>
+</header>
+<div class="layout">
+  <aside class="side">
+    <nav aria-label="Main">
+      <a href="/" data-icon="home">Home</a>
+      <a class="on" href="/dashboard.html" data-icon="folder">My Files</a>
+    </nav>
+  </aside>
+  <main class="content">
+    <h1 class="page-title">My Files</h1>
+    <p class="muted">Browse and download shared files</p>
+    <div id="files"></div>
+  </main>
+</div>
+<footer class="footer">
+  <strong>Suryakanta Cloud Vault</strong>
+  <span>Your Files. Your Cloud. Your Control.</span>
+  <span class="muted small">Files are stored in Google Drive. Download requests record your name, email address and time.</span>
+</footer>
+<script type="module" src="/assets/js/dashboard.js"></script>
+</body>
+</html>

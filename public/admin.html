@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin · Suryakanta Cloud Vault</title>
+  <meta name="description" content="Suryakanta Cloud Vault. Your Files. Your Cloud. Your Control.">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dark-mode.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script src="/assets/js/theme.js"></script>
+</head>
+<body class="locked">
+<header class="topbar">
+  <a class="brand" href="/"><img src="/assets/icons/favicon.svg" alt="" width="36" height="36"><span>Suryakanta <b>Cloud Vault</b></span></a>
+  <span class="mode">Administrator Mode</span>
+  <div class="top-actions">
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle light or dark mode"></button>
+    <button class="icon-btn" type="button" id="logout" aria-label="Sign out" data-icon="logout"></button>
+  </div>
+</header>
+<div class="layout">
+  <aside class="side">
+    <nav aria-label="Administrator">
+      <a href="#overview" data-icon="grid">Overview</a>
+      <a href="#files" data-icon="folder">Files</a>
+      <a href="#records" data-icon="users">Records</a>
+      <a href="#drive" data-icon="drive">Drive</a>
+      <a href="#activity" data-icon="activity">Activity</a>
+    </nav>
+  </aside>
+  <main class="content">
+    <section class="view" id="view-overview" hidden>
+      <h1 class="page-title">Dashboard</h1>
+      <p class="muted">Your vault at a glance</p>
+      <div id="view-overview-body"></div>
+    </section>
+    <section class="view" id="view-files" hidden>
+      <div class="view-head">
+        <div><h1 class="page-title">My Files</h1><p class="muted">Browse and manage your cloud files</p></div>
+        <div class="button-row">
+          <button class="btn primary" type="button" id="upload" data-icon="upload">Upload</button>
+          <button class="btn ghost" type="button" id="new-folder" data-icon="plus">New folder</button>
+          <button class="btn ghost" type="button" id="refresh" data-icon="refresh">Refresh</button>
+          <input type="file" id="upload-input" multiple hidden>
+        </div>
+      </div>
+      <div id="uploads" aria-live="polite"></div>
+      <div id="files"></div>
+    </section>
+    <section class="view" id="view-records" hidden>
+      <div class="view-head">
+        <div><h1 class="page-title">Public User Records</h1><p class="muted">Everyone who requested a download</p></div>
+        <button class="btn primary" type="button" id="export" data-icon="download">Export CSV</button>
+      </div>
+      <form id="record-filters" class="card filters">
+        <label class="field"><span>Name</span><input name="name"></label>
+        <label class="field"><span>Email</span><input name="email"></label>
+        <label class="field"><span>File name or ID</span><input name="file"></label>
+        <label class="field"><span>From</span><input type="date" name="from"></label>
+        <label class="field"><span>To</span><input type="date" name="to"></label>
+        <label class="field"><span>Sort by</span><select name="sort"><option value="downloaded_at">Date</option><option value="full_name">Name</option><option value="email">Email</option><option value="file_name">File</option><option value="id">Record ID</option></select></label>
+        <label class="field"><span>Order</span><select name="dir"><option value="desc">Descending</option><option value="asc">Ascending</option></select></label>
+        <div class="button-row"><button class="btn primary" type="submit">Search</button><button class="btn ghost" type="reset">Clear</button></div>
+      </form>
+      <div id="records"></div>
+    </section>
+    <section class="view" id="view-drive" hidden>
+      <h1 class="page-title">Google Drive</h1>
+      <p class="muted">Storage account and visitor settings</p>
+      <div id="drive-body"></div>
+    </section>
+    <section class="view" id="view-activity" hidden>
+      <h1 class="page-title">Activity log</h1>
+      <p class="muted">The last 100 administrator events</p>
+      <div id="activity-body"></div>
+    </section>
+  </main>
+</div>
+<script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>
